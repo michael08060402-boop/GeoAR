@@ -27,4 +27,21 @@ public class NavegacionEscenas : MonoBehaviour
         NivelSeleccionado = "Primaria";
         SceneManager.LoadScene("MenuNivel");
     }
+
+
+    public void VolverAMenuNivel()
+    {
+        SceneManager.LoadScene("MenuNivel");
+    }
+
+
+    public void IrASeleccionFigura()
+    {
+        SceneManager.LoadScene("SeleccionFigura");
+    }
+
+    public void VolverASeleccionFigura()
+    {
+        SceneManager.LoadScene("SeleccionFigura");
+    }
 }

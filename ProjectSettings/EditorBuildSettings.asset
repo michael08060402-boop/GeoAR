@@ -14,5 +14,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MenuNivel.unity
     guid: 75b2a77c52048cf41953a1ff68c4c2a8
+  - enabled: 1
+    path: Assets/Scenes/SeleccionFigura.unity
+    guid: 03e677a5f6cd0ea4db1e44ec6174408b
+  - enabled: 1
+    path: Assets/Scenes/ExplorarFigura.unity
+    guid: 6232d96fdf8d4eb48a8460b0203b9a89
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
