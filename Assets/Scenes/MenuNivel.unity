@@ -651,7 +651,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 248493603}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1521869095}
+        m_TargetAssemblyTypeName: NavegacionEscenas, Assembly-CSharp
+        m_MethodName: IrACrearFiguras
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &248493603
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2375,6 +2387,9 @@ MonoBehaviour:
   tarjetaExplorar: {fileID: 629925609}
   tarjetaCrear: {fileID: 248493603}
   tarjetaAprender: {fileID: 778531541}
+  textoExplorar: {fileID: 1963753330}
+  textoCrear: {fileID: 464238183}
+  textoAprender: {fileID: 806650551}
   colorExplorar: {r: 0.07058824, g: 0.72156864, b: 0.6509804, a: 1}
   colorCrear: {r: 0.9137255, g: 0.30980393, b: 0.4745098, a: 1}
   colorAprender: {r: 0.19215687, g: 0.60784316, b: 0.28235295, a: 1}

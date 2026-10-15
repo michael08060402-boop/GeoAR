@@ -20,5 +20,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ExplorarFigura.unity
     guid: 6232d96fdf8d4eb48a8460b0203b9a89
+  - enabled: 1
+    path: Assets/Scenes/Taller3D_1.unity
+    guid: 6f88ef49bc3ec8142a3ed1f36098cc25
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
