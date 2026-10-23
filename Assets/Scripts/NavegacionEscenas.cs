@@ -53,7 +53,7 @@ public class NavegacionEscenas : MonoBehaviour
         }
         else
         {
-            SceneManager.LoadScene("CrearFigurasInicial");
+            SceneManager.LoadScene("Taller2D_Inicial");
         }
     }
 }

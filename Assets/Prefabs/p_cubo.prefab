@@ -69,7 +69,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b144b8d196216f945bd4bf304e9a5dba, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -153,3 +153,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 852b5eadc4351ca4eb466f0e723badcc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoverFigura3D
+  limitesX: {x: -5, y: 5}
+  limitesY: {x: 0.5, y: 6}
+  limitesZ: {x: -5, y: 8}
+  sensibilidadAltura: 0.01

@@ -64,6 +64,7 @@ public class SelectorFiguras : MonoBehaviour
             imagenesFiguras[i].sprite = sprites[i];
         }
     }
+
     public void SeleccionarFigura(int indice)
     {
         if (indice < 0 || indice >= 6)
@@ -76,6 +77,10 @@ public class SelectorFiguras : MonoBehaviour
 
         Debug.Log("Figura seleccionada: " + indice);
 
+        // Reproducir sonido al seleccionar una figura
+        AudioManager.Instance?.ReproducirBurbuja();
+
         UnityEngine.SceneManagement.SceneManager.LoadScene("ExplorarFigura");
     }
+
 }

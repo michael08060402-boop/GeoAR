@@ -39,6 +39,8 @@ public class GeneradorFiguras : MonoBehaviour
         );
 
         figurasCreadas.Add(nuevaFigura);
+
+        AudioManager.Instance?.ReproducirBurbuja();
     }
 
     public void LimpiarTodo()

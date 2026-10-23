@@ -14,7 +14,7 @@ public class CrearFiguras2D : MonoBehaviour
         Rombo
     }
 
-    [Header("Figura geométrica")]
+    [Header("Figura geometrica")]
     [SerializeField] private TipoFigura tipoFigura = TipoFigura.Circulo;
 
     [Header("Dimensiones")]
@@ -25,6 +25,14 @@ public class CrearFiguras2D : MonoBehaviour
     private void Start()
     {
         GenerarFigura();
+
+        MeshCollider colliderFigura = GetComponent<MeshCollider>();
+
+        if (colliderFigura != null)
+        {
+            colliderFigura.sharedMesh = null;
+            colliderFigura.sharedMesh = GetComponent<MeshFilter>().mesh;
+        }
     }
 
     private void GenerarFigura()
@@ -152,12 +160,12 @@ public class CrearFiguras2D : MonoBehaviour
             triangulos[t++] = i + cantidad;
             triangulos[t++] = siguiente + cantidad;
 
-            // Borde lateral: primer triángulo
+            // Primer triangulo lateral
             triangulos[t++] = i;
             triangulos[t++] = siguiente;
             triangulos[t++] = siguiente + cantidad;
 
-            // Borde lateral: segundo triángulo
+            // Segundo triangulo lateral
             triangulos[t++] = i;
             triangulos[t++] = siguiente + cantidad;
             triangulos[t++] = i + cantidad;
